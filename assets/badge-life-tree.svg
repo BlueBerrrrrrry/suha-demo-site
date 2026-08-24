@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="480" height="480">
+  <defs>
+    <path id="rt" d="M30,120 A90,90 0 1 1 210,120" fill="none"/>
+    <path id="rb" d="M30,120 A90,90 0 1 0 210,120" fill="none"/>
+    <radialGradient id="bg" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#fdfbff"/>
+      <stop offset="0.72" stop-color="#f3edfa"/>
+      <stop offset="1" stop-color="#e4d9f2"/>
+    </radialGradient>
+    <linearGradient id="trunkG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a3b8f"/>
+      <stop offset="1" stop-color="#5a1f66"/>
+    </linearGradient>
+    <radialGradient id="crownG" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#9a5cb4"/>
+      <stop offset="1" stop-color="#6f2f85"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 圆形底 -->
+  <circle cx="120" cy="120" r="116" fill="url(#bg)"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#660874" stroke-width="3.5"/>
+  <circle cx="120" cy="120" r="86" fill="none" stroke="#8a5a2f" stroke-width="1.4"/>
+
+    <!-- 弧形校名（楷书/题字风，参考中传书法体校名） -->
+  <text font-family="'STXingkai','KaiTi','STKaiti','楷体','Kaiti SC',cursive" font-size="21" font-weight="700" fill="#5a2a66" letter-spacing="3">
+    <textPath href="#rt" startOffset="50%" text-anchor="middle">西 南 人 文 艺 术 大 学</textPath>
+  </text>
+  <text font-family="Georgia,serif" font-size="7.6" fill="#7a5a2f" letter-spacing="2">
+    <textPath href="#rb" startOffset="50%" text-anchor="middle">SOUTHWEST UNIVERSITY OF HUMANITIES AND ARTS</textPath>
+  </text>
+
+  <!-- ================= 中央画面 ================= -->
+  <g>
+    <!-- 地面弧线 -->
+    <path d="M58,162 Q120,150 182,162" fill="none" stroke="#5a2a66" stroke-width="3" stroke-linecap="round"/>
+    <!-- 树根土丘 -->
+    <path d="M100,159 Q120,148 140,159 Q120,153 100,159 Z" fill="#8a5a2f" opacity="0.55"/>
+
+    <!-- 生命树：树干（对称渐细，底部直连地面） -->
+    <path d="M113,158 C111,134 109,118 110,110 L130,110 C131,118 129,134 127,158 Z" fill="url(#trunkG)"/>
+    <!-- 树冠（更宽更饱满，对称云形） -->
+    <circle cx="120" cy="76" r="33" fill="url(#crownG)"/>
+    <circle cx="96" cy="92" r="19" fill="url(#crownG)"/>
+    <circle cx="144" cy="92" r="19" fill="url(#crownG)"/>
+    <circle cx="108" cy="88" r="16" fill="url(#crownG)"/>
+    <circle cx="132" cy="88" r="16" fill="url(#crownG)"/>
+    <circle cx="120" cy="106" r="14" fill="url(#crownG)"/>
+    <!-- 金色果实点缀 -->
+    <circle cx="96" cy="76" r="2.8" fill="#c9a35c"/>
+    <circle cx="134" cy="68" r="2.8" fill="#c9a35c"/>
+    <circle cx="120" cy="90" r="2.8" fill="#c9a35c"/>
+    <circle cx="90" cy="94" r="2.3" fill="#c9a35c"/>
+    <circle cx="150" cy="94" r="2.3" fill="#c9a35c"/>
+
+    <!-- 左侧人：屈膝坐、闭眼、背靠树（面向外侧） -->
+    <g id="person-left" transform="translate(176,0) scale(-1,1)">
+      <g fill="#5a2a66">
+      <!-- 头 -->
+      <circle cx="79" cy="114" r="9.2"/>
+      <!-- 闭眼（背景色弧线 = 闭合双眼） -->
+      <path d="M75,113 q4,3 8,0" fill="none" stroke="#f3edfa" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- 身体背弧（头→臀部） -->
+      <path d="M79,123 C74,131 72,139 75,146 C76,149 79,151 83,151 L95,151 C95,147 92,140 88,135 C85,131 83,127 82,124 Z"/>
+      <!-- 屈膝：大腿平抬 + 小腿向下 -->
+      <path d="M83,151 L97,151 L97,145 C93,142 88,142 84,144 Z" fill="#6f2f85"/>
+      <path d="M94,145 L94,157 C94,159 96,160 98,160 L84,160 C82,160 82,158 83,157 L84,157 L84,146 Z" fill="#5a2a66"/>
+      <!-- 手臂：搭膝靠树 -->
+      <path d="M81,132 C87,135 91,141 91,148" fill="none" stroke="#5a2a66" stroke-width="4.4" stroke-linecap="round"/>
+    </g>
+    </g>
+
+    <!-- 右侧人（镜像，保证左右对称） -->
+    <use href="#person-left" transform="translate(240,0) scale(-1,1)"/>
+
+    <!-- 金环点缀（底座两侧小点 = 生命种子） -->
+    <circle cx="70" cy="160" r="2.2" fill="#c9a35c"/>
+    <circle cx="170" cy="160" r="2.2" fill="#c9a35c"/>
+  </g>
+
+  <!-- 底部年份（演示） -->
+  <text x="120" y="222" font-family="Georgia,serif" font-size="10" fill="#7a5a2f" text-anchor="middle" letter-spacing="2">MMXXVI · 山 水 人 文</text>
+</svg>

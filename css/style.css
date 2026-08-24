@@ -55,9 +55,8 @@ img { max-width: 100%; }
 .topbar-inner { display: flex; align-items: center; gap: 20px; padding: 10px 24px; max-width: 1280px; margin: 0 auto; }
 .brand { display: flex; align-items: center; gap: 10px; }
 .brand-mark {
-  width: 42px; height: 42px; display: grid; place-items: center;
-  background: var(--gold); color: var(--ink); border-radius: 8px;
-  font-size: 22px; font-weight: 700;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: #f5f0e6; object-fit: cover; display: block;
 }
 .brand-text strong { display: block; font-size: 18px; letter-spacing: 2px; }
 .brand-text span { display: block; font-size: 10px; opacity: .75; letter-spacing: .4px; }
