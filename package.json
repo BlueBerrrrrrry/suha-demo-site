@@ -1,0 +1,9 @@
+{
+  "name": "southwest-humanities-art-university-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "西南人文艺术大学官网首页（概念演示站点）— 零依赖本地网站",
+  "scripts": {
+    "start": "node scripts/serve.js"
+  }
+}

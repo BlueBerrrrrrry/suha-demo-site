@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>西南人文艺术大学 · Southwest University of Humanities and Arts（概念演示）</title>
+<meta name="description" content="西南人文艺术大学官网首页——本页面为概念演示网站，不代表真实高校。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳过导航</a>
+
+<!-- 顶部信息栏 -->
+<header id="topbar">
+  <div class="container topbar-inner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">文</div>
+      <div class="brand-text">
+        <strong>西南人文艺术大学</strong>
+        <span>Southwest University of Humanities and Arts</span>
+      </div>
+    </div>
+    <nav class="top-nav" aria-label="主导航">
+      <a href="#about">学校概况</a>
+      <a href="#colleges">院系设置</a>
+      <a href="#education">人才培养</a>
+      <a href="#research">科研创作</a>
+      <a href="#admissions">招生就业</a>
+      <a href="#international">国际交流</a>
+      <a href="#campus-life">校园生活</a>
+    </nav>
+    <div class="top-actions">
+      <button id="btn-search" aria-label="搜索" title="搜索">🔍</button>
+      <a class="portal" href="#portal">信息门户</a>
+      <button id="btn-menu" class="menu-btn" aria-label="菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- 移动端菜单 -->
+<div id="mobile-menu" hidden>
+  <nav aria-label="移动端导航">
+    <a href="#about">学校概况</a>
+    <a href="#colleges">院系设置</a>
+    <a href="#education">人才培养</a>
+    <a href="#research">科研创作</a>
+    <a href="#admissions">招生就业</a>
+    <a href="#international">国际交流</a>
+    <a href="#campus-life">校园生活</a>
+  </nav>
+  <div class="mobile-links">
+    <a href="#portal">信息门户</a>
+    <a href="#contact">联系我们</a>
+  </div>
+</div>
+
+<main id="main">
+  <!-- Hero 首屏 -->
+  <section class="hero" id="hero" aria-label="学校主视觉">
+    <div class="hero-art" aria-hidden="true">
+      <svg class="mountains" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice">
+        <path d="M0 560 L0 420 Q120 300 260 380 T560 330 Q700 240 860 360 T1120 300 Q1300 220 1440 340 L1440 560 Z" fill="rgba(255,255,255,0.05)"></path>
+        <path d="M0 560 L0 470 Q180 380 340 450 T760 420 Q980 340 1160 440 T1440 400 L1440 560 Z" fill="rgba(255,255,255,0.09)"></path>
+        <path d="M0 560 L0 520 Q260 460 480 515 T1000 500 Q1240 460 1440 520 L1440 560 Z" fill="rgba(0,0,0,0.18)"></path>
+      </svg>
+      <div class="hero-sun" aria-hidden="true"></div>
+    </div>
+    <div class="container hero-content">
+      <h1>在山水之间，<br>书写人文与艺术的新篇章</h1>
+      <p class="hero-sub">西南人文艺术大学 · Southwest University of Humanities and Arts</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#about">了解学校</a>
+        <a class="btn btn-ghost" href="#admissions">查看招生</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">▼</div>
+  </section>
+
+  <!-- 快速入口 -->
+  <section class="quick" aria-label="快速入口">
+    <div class="container quick-grid" id="quick-grid"></div>
+  </section>
+
+  <!-- 新闻与通知 -->
+  <section class="section news" aria-label="校园新闻与通知">
+    <div class="container">
+      <div class="section-head">
+        <h2>新闻与通知</h2>
+        <div class="section-tabs">
+          <button class="tab active" data-tab="news">校园新闻</button>
+          <button class="tab" data-tab="notices">通知公告</button>
+        </div>
+      </div>
+      <div id="news-list" class="cards news-cards"></div>
+      <div class="more-row"><a class="btn btn-outline" href="#news-more">更多新闻（演示）</a></div>
+    </div>
+  </section>
+
+  <!-- 学校特色 -->
+  <section class="section about" id="about" aria-label="学校特色">
+    <div class="container">
+      <div class="section-head"><h2>学校特色</h2><p>人文精神与艺术实践相融合的现代大学</p></div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>山川之间，人文与创造共生</h3>
+          <p>学校以西南地域文化与当代艺术实践为双翼，构建「人文、艺术、科技」交叉的教育生态。面向未来的艺术教育，强调从田野到工作坊、从传统到数字媒介的完整创作链。</p>
+          <ul>
+            <li>人文精神与艺术实践融合</li>
+            <li>西南地域文化研究方向</li>
+            <li>数字艺术与传统文化创新</li>
+            <li>影视、设计、音乐、戏剧、美术、文化遗产等方向并举</li>
+          </ul>
+        </div>
+        <div class="stat-cards" id="stat-cards"></div>
+      </div>
+      <p class="demo-note">* 以上指标为「演示数据」，不代表真实学校。</p>
+    </div>
+  </section>
+
+  <!-- 学院与学科 -->
+  <section class="section colleges" id="colleges" aria-label="学院与学科">
+    <div class="container">
+      <div class="section-head"><h2>学院与学科</h2><p>六个特色学院，构建多元艺文生态</p></div>
+      <div class="college-grid" id="college-grid"></div>
+    </div>
+  </section>
+
+  <!-- 校园文化专题 -->
+  <section class="section culture" id="campus-life" aria-label="校园文化专题">
+    <div class="container">
+      <div class="section-head"><h2>校园文化</h2><p>山地校园里的青年创作现场</p></div>
+    </div>
+    <div class="culture-track" id="culture-track"></div>
+  </section>
+
+  <!-- 招生/服务 CTA -->
+  <section class="cta" id="admissions" aria-label="招生服务">
+    <div class="container cta-inner">
+      <h2>发现你的创作方向</h2>
+      <p>2026 招生信息（演示）· 面向未来的艺术教育 · 招生就业服务专线（演示）</p>
+      <div class="cta-btns">
+        <a class="btn btn-light" href="#admissions-more">查看招生专题（演示）</a>
+        <a class="btn btn-dark" href="#contact">联系我们</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 国际交流（演示锚点） -->
+  <section class="section" id="international" aria-label="国际交流" hidden></section>
+  <section class="section" id="education" aria-label="人才培养" hidden></section>
+  <section class="section" id="research" aria-label="科研创作" hidden></section>
+  <section class="section" id="portal" aria-label="信息门户" hidden></section>
+</main>
+
+<!-- 搜索面板 -->
+<div id="search-overlay" hidden role="dialog" aria-modal="true" aria-label="站内搜索（演示）">
+  <div class="search-box">
+    <input type="search" id="search-input" placeholder="站内搜索（演示）…" aria-label="搜索关键词">
+    <button id="search-close" aria-label="关闭搜索">✕</button>
+  </div>
+</div>
+
+<button id="back-top" aria-label="返回顶部" title="返回顶部">↑</button>
+
+<!-- 页脚 -->
+<footer id="contact">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <strong>西南人文艺术大学</strong>
+      <span>Southwest University of Humanities and Arts</span>
+      <p>地址：四川省成都市西南人文艺术大学城（演示地址）</p>
+      <p>电话：028-8888-XXXX（演示信息）· 邮箱：demo@su-ha.edu.cn（演示信息）</p>
+    </div>
+    <nav class="footer-links" aria-label="页脚快速链接">
+      <a href="#hero">回到顶部</a>
+      <a href="#about">学校概况</a>
+      <a href="#colleges">院系设置</a>
+      <a href="#admissions">招生就业</a>
+      <a href="#campus-life">校园生活</a>
+    </nav>
+    <div class="footer-note">
+      <p>本页面为概念演示网站，不代表真实高校官方网站。</p>
+      <p>备案信息：演示占位</p>
+    </div>
+  </div>
+  <div class="footer-bar">© 2026 西南人文艺术大学（概念演示） · 仅作学习与演示用途</div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
