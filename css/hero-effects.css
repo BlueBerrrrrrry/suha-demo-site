@@ -1,0 +1,14 @@
+/* Film-grain hero: retain sharp image detail beneath a dark, fine noise texture. */
+.hero-image{filter:saturate(.78) contrast(1.08) brightness(.88);transform:none}
+.hero-shade{background:linear-gradient(90deg,rgba(7,18,24,.72),rgba(12,25,32,.3) 48%,rgba(15,29,34,.12)),linear-gradient(0deg,#081116ed,transparent 65%,#08111624)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('../assets/film-grain.svg') repeat;background-size:240px 240px;opacity:.18}
+.hero-grid{opacity:.035}
+.campus-panorama img{object-position:65% 0%}
+.brand>img{border-radius:50%;object-fit:contain;width:52px;height:52px;background:#fff;flex-shrink:0}
+@media(max-width:720px){.brand>img{width:44px;height:44px}}
+.fuzzy-line{display:block;position:relative;width:max-content;max-width:100%;white-space:nowrap}
+.fuzzy-source{display:inline-block}
+.fuzzy-ready .fuzzy-source{opacity:0}
+.fuzzy-canvas{position:absolute;top:0;pointer-events:none;max-width:none}
+@media(max-width:720px){.hero-shade{background:linear-gradient(90deg,#091923aa,#142a3426),linear-gradient(0deg,#081116ed,transparent 75%)}.hero h1{font-size:clamp(49px,15.8vw,62px)}}
+@media(prefers-reduced-motion:reduce){.fuzzy-ready .fuzzy-source{opacity:1}.fuzzy-canvas{display:none}}

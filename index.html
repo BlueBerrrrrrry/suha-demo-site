@@ -1,194 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>西南人文艺术大学官网｜人文艺术教育平台</title>
-<meta name="description" content="西南人文艺术大学是关注西南地域文化、人文精神与艺术实践的教育展示平台。本站为虚构学校的概念演示网站，不代表真实高校。">
-<meta name="keywords" content="西南人文艺术大学,西南人文艺术大学官网,人文艺术教育,艺术教育,人文教育,西南文化,艺术院校,创意艺术,创意艺术,教育平台">
-<link rel="stylesheet" href="css/style.css">
-<link rel="icon" type="image/svg+xml" href="assets/badge-life-tree.svg">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101516">
+  <meta name="description" content="电子竞技大学：探索电子竞技、玩法设计、3A游戏开发、数字艺术与虚拟世界的虚构大学概念网站。">
+  <title>电子竞技大学 · 下一局，创造世界</title>
+  <link rel="icon" href="assets/university-badge.png" type="image/png">
+  <link rel="preload" href="assets/night-city.webp" as="image">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero-effects.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/fuzzy-text.js" defer></script>
 </head>
 <body>
-<a class="skip-link" href="#main">跳过导航</a>
-
-<!-- 顶部信息栏 -->
-<header id="topbar">
-  <div class="container topbar-inner">
-    <div class="brand">
-      <img class="brand-mark" src="assets/badge-life-tree.svg" alt="西南人文艺术大学校徽" title="西南人文艺术大学校徽">
-      <div class="brand-text">
-        <strong>西南人文艺术大学</strong>
-        <span>Southwest University of Humanities and Arts</span>
-      </div>
-    </div>
-    <nav class="top-nav" aria-label="主导航">
-      <a href="#about">学校概况</a>
-      <a href="#colleges">院系设置</a>
-      <a href="#education">人才培养</a>
-      <a href="#research">科研创作</a>
-      <a href="#admissions">招生就业</a>
-      <a href="#international">国际交流</a>
-      <a href="#campus-life">校园生活</a>
-    </nav>
-    <div class="top-actions">
-      <button id="btn-search" aria-label="搜索" title="搜索">🔍</button>
-      <a class="portal" href="#portal">信息门户</a>
-      <button id="btn-menu" class="menu-btn" aria-label="菜单" aria-expanded="false">☰</button>
-    </div>
-  </div>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="电子竞技大学 首页"><img src="assets/university-badge.png" alt="电子竞技大学校徽" width="40" height="40"><span><strong>电子竞技大学</strong><small>ESPORTS UNIVERSITY</small></span></a>
+  <nav class="desktop-nav" aria-label="主导航"><a href="#about">认识电大</a><a href="#schools">学院与专业</a><a href="#projects">创作现场</a><a href="#campus">校园生活</a></nav>
+  <a href="#explore" class="header-cta">探索你的可能 <span>↗</span></a>
+  <button class="menu-button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-nav">☰</button>
 </header>
-
-<!-- 移动端菜单 -->
-<div id="mobile-menu" hidden>
-  <nav aria-label="移动端导航">
-    <a href="#about">学校概况</a>
-    <a href="#colleges">院系设置</a>
-    <a href="#education">人才培养</a>
-    <a href="#research">科研创作</a>
-    <a href="#admissions">招生就业</a>
-    <a href="#international">国际交流</a>
-    <a href="#campus-life">校园生活</a>
-  </nav>
-  <div class="mobile-links">
-    <a href="#portal">信息门户</a>
-    <a href="#contact">联系我们</a>
-  </div>
-</div>
-
+<nav id="mobile-nav" aria-label="移动端导航" hidden><a href="#about">认识电大</a><a href="#schools">学院与专业</a><a href="#projects">创作现场</a><a href="#campus">校园生活</a><a href="#explore">探索你的可能 ↗</a></nav>
 <main id="main">
-  <!-- Hero 首屏 -->
-  <section class="hero" id="hero" aria-label="学校主视觉">
-    <div class="hero-art" aria-hidden="true">
-      <svg class="mountains" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice">
-        <path d="M0 560 L0 420 Q120 300 260 380 T560 330 Q700 240 860 360 T1120 300 Q1300 220 1440 340 L1440 560 Z" fill="rgba(255,255,255,0.05)"></path>
-        <path d="M0 560 L0 470 Q180 380 340 450 T760 420 Q980 340 1160 440 T1440 400 L1440 560 Z" fill="rgba(255,255,255,0.09)"></path>
-        <path d="M0 560 L0 520 Q260 460 480 515 T1000 500 Q1240 460 1440 520 L1440 560 Z" fill="rgba(0,0,0,0.18)"></path>
-      </svg>
-      <div class="hero-sun" aria-hidden="true"></div>
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <img class="hero-image" src="assets/night-city.webp" width="1920" height="1080" alt="未来都市天际线下，一位游戏角色站在黑色跑车旁">
+    <div class="hero-shade"></div><div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-content container">
+      <p class="eyebrow"><span class="live-dot"></span> ENTER THE NEXT LEVEL <span class="label-line"></span> SINCE THE FUTURE</p>
+      <h1 id="hero-title"><span class="fuzzy-line"><span class="fuzzy-source">下一局，</span></span><em class="fuzzy-line"><span class="fuzzy-source">创造世界。</span></em></h1>
+      <p class="hero-lede">从热爱游戏，到定义游戏。<br>在这里，把你的想象力，写进下一个世界。</p>
+      <div class="hero-actions"><a class="button primary" href="#schools">选择你的主场 <span>↗</span></a><button class="button glass" data-tour><span class="play">▷</span> 开启校园漫游</button></div>
+      <p class="hero-note"><span>01 / 01</span> NIGHT CITY · 未来校园灵感</p>
     </div>
-    <div class="container hero-content">
-      <h1>在山水之间，<br>书写人文与艺术的新篇章</h1>
-      <p class="hero-sub">西南人文艺术大学 · Southwest University of Humanities and Arts</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#about">了解学校</a>
-        <a class="btn btn-ghost" href="#admissions">查看招生</a>
+    <div class="hero-coordinate" aria-hidden="true"><span>WORLD_2077</span><i></i><span>IMAGINATION<br>HAS NO LIMIT.</span></div>
+    <div class="hero-bottom container"><span><i></i> 电子竞技大学 · 虚构校园概念计划</span><a href="#about">向下探索 <span>↓</span></a></div>
+  </section>
+  <div class="ticker" aria-label="游戏 竞技 艺术 科技"><div><span>PLAY</span><b>✳</b><span>CREATE</span><b>✳</b><span>COMPETE</span><b>✳</b><span>GO BEYOND</span><b>✳</b><span class="ticker-outline">NEXT LEVEL STARTS HERE</span><b>↗</b></div></div>
+  <section class="section about container" id="about">
+    <div class="section-marker"><span>01 / ABOUT EU</span><span class="tiny-tag">一所面向想象力的大学</span></div>
+    <div class="about-grid"><h2>热爱不止于通关。<br>更在于，<em>创造下一关。</em></h2><div class="about-copy"><p>如果大学是一张开放世界地图，你会选择怎样的成长路线？</p><p>电子竞技大学是一所关于未来教育的虚构实验。在竞技场磨炼协作，在引擎里构建城市，在故事中探索人性。让玩家的好奇心，成为创作者的第一行代码。</p><a class="text-link" href="#schools">发现你的成长路线 <span>↗</span></a></div></div>
+    <div class="principles"><div><strong>05<span> / PATHS</span></strong><p>五大学科方向，自由探索</p></div><div><strong>3A<span> / AMBITION</span></strong><p>以高品质游戏为创作目标</p></div><div><strong>∞<span> / POSSIBILITIES</span></strong><p>不设边界的想象力</p></div><div class="principle-note"><span>OUR PHILOSOPHY</span><p>敢玩。敢想。<br>敢把未来做出来。</p><span class="plus">＋</span></div></div>
+  </section>
+  <figure class="campus-panorama container"><img src="assets/campus-day.webp" alt="日光下，机械手臂角色走向未来都市街区" width="1920" height="1080" loading="lazy"><figcaption><span>WELCOME TO YOUR OPEN WORLD</span><strong>带着热爱，走进下一站。</strong><small>未来校园 · 视觉灵感</small></figcaption></figure>
+  <section class="section schools" id="schools"><div class="container">
+    <div class="section-marker"><span>02 / CHOOSE YOUR CLASS</span><span class="tiny-tag">学院与专业 · 概念设置</span></div>
+    <div class="section-heading"><h2>找到你的<em>天赋树。</em></h2><p>每一种热爱，都有自己的进阶路线。<br>从第一场对局，到第一个属于你的世界。</p></div>
+    <div class="school-layout">
+      <div class="school-tabs" role="tablist" aria-label="选择学院" aria-orientation="vertical">
+        <button role="tab" aria-selected="true" aria-controls="school-panel" id="school-tab-0" data-school="0"><span class="tab-number">01</span><span>电子竞技学院<small>ESPORTS & COMPETITION</small></span><b>↗</b></button>
+        <button role="tab" aria-selected="false" aria-controls="school-panel" id="school-tab-1" data-school="1" tabindex="-1"><span class="tab-number">02</span><span>游戏开发学院<small>GAME DEVELOPMENT</small></span><b>↗</b></button>
+        <button role="tab" aria-selected="false" aria-controls="school-panel" id="school-tab-2" data-school="2" tabindex="-1"><span class="tab-number">03</span><span>数字艺术学院<small>DIGITAL ARTS</small></span><b>↗</b></button>
+        <button role="tab" aria-selected="false" aria-controls="school-panel" id="school-tab-3" data-school="3" tabindex="-1"><span class="tab-number">04</span><span>未来交互学院<small>FUTURE INTERACTION</small></span><b>↗</b></button>
+        <button role="tab" aria-selected="false" aria-controls="school-panel" id="school-tab-4" data-school="4" tabindex="-1"><span class="tab-number">05</span><span>玩法设计学院<small>GAMEPLAY DESIGN</small></span><b>↗</b></button>
+      </div>
+      <div class="school-panel" id="school-panel" role="tabpanel" aria-labelledby="school-tab-0" tabindex="0">
+        <div class="school-art school-photo" aria-hidden="true"><img src="assets/creative-lab.webp" alt="" width="1920" height="1080" loading="lazy"><span class="art-cross">＋</span><span class="art-code">EU / SKILL SYSTEM</span><span class="art-word" id="school-word">GG.</span><div class="art-bottom"><span>PLAYER → CREATOR</span><span>LV. 01 — ∞</span></div></div>
+        <div class="school-detail"><span class="eyebrow" id="school-kicker">01 / ESPORTS & COMPETITION</span><h3 id="school-title">不只赢下比赛，更读懂比赛。</h3><p id="school-description">从战术分析、团队沟通，到赛事导播与俱乐部运营，探索竞技背后的完整生态。</p><div class="tags" id="school-tags"><span>战术与数据分析</span><span>赛事制作</span><span>竞技心理</span></div><button class="text-link" id="school-more">查看培养路线 <span>↗</span></button></div>
       </div>
     </div>
-    <div class="hero-scroll" aria-hidden="true">▼</div>
-  </section>
-
-  <!-- 快速入口 -->
-  <section class="quick" aria-label="快速入口">
-    <div class="container quick-grid" id="quick-grid"></div>
-  </section>
-
-  <!-- 新闻与通知 -->
-  <section class="section news" aria-label="校园新闻与通知">
-    <div class="container">
-      <div class="section-head">
-        <h2>新闻与通知</h2>
-        <div class="section-tabs">
-          <button class="tab active" data-tab="news">校园新闻</button>
-          <button class="tab" data-tab="notices">通知公告</button>
-        </div>
-      </div>
-      <div id="news-list" class="cards news-cards"></div>
-      <div class="more-row"><a class="btn btn-outline" href="#news-more">更多新闻（演示）</a></div>
+  </div></section>
+  <section class="section container projects" id="projects">
+    <div class="section-marker"><span>03 / WORK IN PROGRESS</span><span class="tiny-tag">校园创作提案</span></div>
+    <div class="section-heading"><h2>让脑洞，<em>成为现实。</em></h2><div class="filters" role="group" aria-label="筛选创作提案"><button data-filter="all" aria-pressed="true">全部</button><button data-filter="game" aria-pressed="false">游戏研发</button><button data-filter="world" aria-pressed="false">世界构建</button><button data-filter="esports" aria-pressed="false">电子竞技</button></div></div>
+    <div class="project-grid" aria-live="polite">
+      <button class="project-card" data-category="world" data-project="0"><div class="project-visual city-art"><img src="assets/city-at-night.webp" alt="夜色中的未来街区与霓虹建筑" width="1920" height="1080" loading="lazy"><span class="project-badge">WORLD BUILDING</span><span class="visual-caption">NIGHT CITY<br><b>RE:IMAGINED</b></span><span class="visual-index">PROJECT / 001</span></div><div class="project-meta"><span>世界构建 / 环境叙事</span><span>概念提案</span></div><h3>重构夜之城 <span>↗</span></h3><p>用一条街道，讲述一个未来世界。</p></button>
+      <button class="project-card" data-category="game" data-project="1"><div class="project-visual city-art character-art"><img src="assets/gameplay-character.webp" alt="黄色夹克游戏角色与科幻装备" width="1920" height="1080" loading="lazy"><span class="project-badge">GAME DEVELOPMENT</span><span class="portal-word">BEYOND<br>THE FRAME</span><span class="visual-index">PROJECT / 002</span></div><div class="project-meta"><span>游戏研发 / 交互原型</span><span>概念提案</span></div><h3>边界之外 <span>↗</span></h3><p>从灰盒关卡开始，做出真正可玩的想法。</p></button>
+      <button class="project-card" data-category="esports" data-project="2"><div class="project-visual arena-art"><span class="project-badge">ESPORTS CULTURE</span><span class="arena-word">NEXT<br><i>UP.</i></span><span class="arena-cross">✳</span><span class="visual-index">PROJECT / 003</span></div><div class="project-meta"><span>电子竞技 / 赛事设计</span><span>概念提案</span></div><h3>下一位，主角 <span>↗</span></h3><p>为校园联赛设计一次完整的高光时刻。</p></button>
     </div>
   </section>
-
-  <!-- 学校特色 -->
-  <section class="section about" id="about" aria-label="学校特色">
-    <div class="container">
-      <div class="section-head"><h2>学校特色</h2><p>人文精神与艺术实践相融合的现代大学</p></div>
-      <div class="about-grid">
-        <div class="about-text">
-          <h3>山川之间，人文与创造共生</h3>
-          <p>学校以西南地域文化与当代艺术实践为双翼，构建「人文、艺术、科技」交叉的教育生态。面向未来的艺术教育，强调从田野到工作坊、从传统到数字媒介的完整创作链。</p>
-          <ul>
-            <li>人文精神与艺术实践融合</li>
-            <li>西南地域文化研究方向</li>
-            <li>数字艺术与传统文化创新</li>
-            <li>影视、设计、音乐、戏剧、美术、文化遗产等方向并举</li>
-          </ul>
-        </div>
-        <div class="stat-cards" id="stat-cards"></div>
-      </div>
-      <p class="demo-note">* 以上指标为「演示数据」，不代表真实学校。</p>
-    </div>
-  </section>
-
-  <!-- 学院与学科 -->
-  <section class="section colleges" id="colleges" aria-label="学院与学科">
-    <div class="container">
-      <div class="section-head"><h2>学院与学科</h2><p>六个特色学院，构建多元艺文生态</p></div>
-      <div class="college-grid" id="college-grid"></div>
-    </div>
-  </section>
-
-  <!-- 校园文化专题 -->
-  <section class="section culture" id="campus-life" aria-label="校园文化专题">
-    <div class="container">
-      <div class="section-head"><h2>校园文化</h2><p>山地校园里的青年创作现场</p></div>
-    </div>
-    <div class="culture-track" id="culture-track"></div>
-  </section>
-
-  <!-- 招生/服务 CTA -->
-  <section class="cta" id="admissions" aria-label="招生服务">
-    <div class="container cta-inner">
-      <h2>发现你的创作方向</h2>
-      <p>2026 招生信息（演示）· 面向未来的艺术教育 · 招生就业服务专线（演示）</p>
-      <div class="cta-btns">
-        <a class="btn btn-light" href="#admissions-more">查看招生专题（演示）</a>
-        <a class="btn btn-dark" href="#contact">联系我们</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 国际交流（演示锚点） -->
-  <section class="section" id="international" aria-label="国际交流" hidden></section>
-  <section class="section" id="education" aria-label="人才培养" hidden></section>
-  <section class="section" id="research" aria-label="科研创作" hidden></section>
-  <section class="section" id="portal" aria-label="信息门户" hidden></section>
+  <section class="campus section" id="campus"><div class="container">
+    <div class="section-marker"><span>04 / A DAY IN OUR WORLD</span><span class="tiny-tag">未来校园生活 · 场景设想</span></div>
+    <div class="section-heading"><h2>日间专注创作，<br><em>夜间乐享游戏。</em></h2><p>白天一起做出好玩的，<br>晚上一起玩个尽兴。</p></div>
+    <div class="day-tabs" role="tablist" aria-label="校园的一天"><button role="tab" id="day-tab-0" aria-selected="false" aria-controls="day-panel" data-day="0" tabindex="-1"><span>09:00</span>灵感上线</button><button role="tab" id="day-tab-1" aria-selected="false" aria-controls="day-panel" data-day="1" tabindex="-1"><span>14:00</span>进入创造</button><button role="tab" id="day-tab-2" aria-selected="true" aria-controls="day-panel" data-day="2"><span>18:00</span>好友集结</button><button role="tab" id="day-tab-3" aria-selected="false" aria-controls="day-panel" data-day="3" tabindex="-1"><span>22:00</span>自由开玩</button></div>
+    <div class="day-panel" id="day-panel" role="tabpanel" aria-labelledby="day-tab-2" tabindex="0"><div class="day-image"><img src="assets/after-hours.webp" alt="紫蓝霓虹中的游戏角色与聚会空间" width="1920" height="1080" loading="lazy"><span id="day-time" aria-hidden="true">18:00</span><span class="day-image-label">FUTURE CAMPUS / CONCEPT SCENE</span></div><div class="day-copy"><span class="eyebrow" id="day-label">AFTER CLASS / 03</span><h3 id="day-title">下课了，<br>今晚玩点什么？</h3><p id="day-description">关掉编辑器，打开好友列表。和室友开黑、约朋友打一场合作闯关，或者窝在沙发上围观一局神操作。今晚只管享受游戏。</p><span class="day-location" id="day-location">↗ 玩家休闲区 · 好友大厅</span></div></div>
+  </div></section>
+  <section class="explore" id="explore"><div class="container explore-inner"><div><p class="eyebrow">YOUR NEXT CHAPTER</p><h2>未来的世界，<br>等你来<em>开局。</em></h2></div><div class="explore-action"><p>不必现在就知道答案。<br>先从你最想做的一件事开始。</p><button class="button dark" id="find-path">发现我的成长路线 <span>↗</span></button><small>互动体验 · 探索你的兴趣方向</small></div><span class="explore-star" aria-hidden="true">✳</span></div></section>
 </main>
-
-<!-- 搜索面板 -->
-<div id="search-overlay" hidden role="dialog" aria-modal="true" aria-label="站内搜索（演示）">
-  <div class="search-box">
-    <input type="search" id="search-input" placeholder="站内搜索（演示）…" aria-label="搜索关键词">
-    <button id="search-close" aria-label="关闭搜索">✕</button>
-  </div>
-</div>
-
-<button id="back-top" aria-label="返回顶部" title="返回顶部">↑</button>
-
-<!-- 页脚 -->
-<footer id="contact">
-  <div class="container footer-grid">
-    <div class="footer-brand">
-      <strong>西南人文艺术大学</strong>
-      <span>Southwest University of Humanities and Arts</span>
-      <p>地址：四川省成都市西南人文艺术大学城（演示地址）</p>
-      <p>电话：028-8888-XXXX（演示信息）· 邮箱：demo@su-ha.edu.cn（演示信息）</p>
-    </div>
-    <nav class="footer-links" aria-label="页脚快速链接">
-      <a href="#hero">回到顶部</a>
-      <a href="#about">学校概况</a>
-      <a href="#colleges">院系设置</a>
-      <a href="#admissions">招生就业</a>
-      <a href="#campus-life">校园生活</a>
-    </nav>
-    <div class="footer-note">
-      <p>本页面为概念演示网站，不代表真实高校官方网站。</p>
-      <p>备案信息：演示占位</p>
-    </div>
-  </div>
-  <div class="footer-bar">© 2026 西南人文艺术大学（概念演示） · 仅作学习与演示用途</div>
-</footer>
-
-<script src="js/data.js"></script>
-<script src="js/app.js"></script>
+<footer><div class="container"><div class="footer-main"><a class="brand" href="#home"><img src="assets/university-badge.png" alt="电子竞技大学校徽" width="42" height="42"><span><strong>电子竞技大学</strong><small>ESPORTS UNIVERSITY</small></span></a><p>PLAY WITH PURPOSE.<br>CREATE WITHOUT LIMITS.</p><a class="text-link" href="#home">返回顶部 ↑</a></div><div class="footer-bottom"><span>© 2026 电子竞技大学 · CONCEPT 02</span><p>本站为虚构学校概念演示，不代表真实高校，不提供真实招生服务。<br>页面图片使用用户提供的《赛博朋克 2077》图片，与游戏官方无关联。</p><span class="footer-status"><i></i> IMAGINATION ONLINE</span></div></div></footer>
+<dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow" id="dialog-kicker">EU / EXPLORER</span><button class="dialog-close" aria-label="关闭弹窗">✕</button></div><div id="dialog-content"></div></dialog>
 </body>
 </html>
