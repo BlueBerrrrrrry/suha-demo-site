@@ -1,0 +1,107 @@
+:root {
+  /* snap：开关、选中滑块、勾选、小控件换位；过冲 0% */
+  --spring-snap: linear(0, 0.0543, 0.1756, 0.3201, 0.4626, 0.59, 0.697, 0.7828, 0.8491, 0.8987, 0.9346, 0.9598, 0.977, 0.9883, 1);
+  --spring-snap-duration: 229ms;
+  /* glide：面板、抽屉、展开收起；过冲 0% */
+  --spring-glide: linear(0, 0.0246, 0.0841, 0.1626, 0.2493, 0.3371, 0.4216, 0.5002, 0.5716, 0.6352, 0.6912, 0.7399, 0.7819, 0.8178, 0.8483, 0.8741, 0.8958, 0.9139, 0.9291, 0.9417, 0.9521, 0.9608, 0.9679, 0.9738, 0.9786, 0.9826, 0.9858, 0.9885, 0.9906, 0.9924, 0.9939, 1);
+  --spring-glide-duration: 497ms;
+  /* flow：视图切换、大面积位移、首屏主角；过冲 0% */
+  --spring-flow: linear(0, 0.0177, 0.0621, 0.123, 0.1927, 0.2662, 0.3397, 0.4107, 0.4778, 0.54, 0.5969, 0.6483, 0.6943, 0.7353, 0.7714, 0.8032, 0.831, 0.8552, 0.8762, 0.8943, 0.91, 0.9234, 0.935, 0.9448, 0.9533, 0.9605, 0.9666, 0.9718, 0.9762, 0.9799, 0.9831, 0.9858, 0.9881, 0.99, 0.9916, 0.9929, 0.9941, 1);
+  --spring-flow-duration: 592ms;
+  /* pop：只给小物件：徽章、点赞、成功标记；过冲 5.4% */
+  --spring-pop: linear(0, 0.0424, 0.1461, 0.2814, 0.4268, 0.5671, 0.6931, 0.7997, 0.8852, 0.9501, 0.9965, 1.027, 1.0449, 1.0529, 1.054, 1.0504, 1.0441, 1.0365, 1.0286, 1.0212, 1.0147, 1.0092, 1);
+  --spring-pop-duration: 351ms;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-exit: cubic-bezier(0.55, 0, 1, 0.45);
+}
+/* 世界画面与浏览器界面分层，截图不加拉伸或变形 */
+:root{--gold:#ffde50;--yellow:#ffde50;--cyan:#d8bbff;--iris:#ac7aff}
+.brand img{width:56px;height:56px;object-fit:contain;background:transparent;flex:none}
+.brand small{color:#fff1bc}
+.overture,.stage-copy p,.scene{ text-shadow:0 1px 10px #0a041b88}
+.desktop-nav a[aria-current]:after{background:linear-gradient(90deg,var(--gold) 0 70%,transparent 70% 79%,var(--iris) 79%)}
+.site-header{background:linear-gradient(#080419bd,transparent)}
+.passport{background:#1b133977;border-color:#efde97a6;color:#fff2b4}
+#panes img:first-child{object-position:6% 50%}
+.stage[data-active="0"] #panes:after{background:linear-gradient(90deg,#0a0b20e8 0%,#111125b0 25%,#18112a22 58%,#1c0f2d14 82%),linear-gradient(#08041a51,transparent 28%,transparent 58%,#0b0b21b0 84%,var(--bg))}
+.stage[data-active="2"]:not([data-active="0"]) #panes:after{background:linear-gradient(95deg,#170932ed,#39104a8c 34%,#7b0eff12 70%,#c110b31c),linear-gradient(#16052787,transparent 30%,transparent 64%,#230a46a3 81%,var(--bg))}
+.stage[data-active="2"] h1 em .fuzzy-source{background:linear-gradient(175deg,#fff0bc 10%,#ff9ace 48%,#cb86ff 94%);background-clip:text;color:transparent;text-shadow:none}
+.stage[data-active="2"] .gilt{background:linear-gradient(112deg,#ffd192,#ff9ce9 60%,#dda4ff)}
+.gilt{background:linear-gradient(110deg,#ffed95,var(--accent,var(--gold)))}
+.stage[data-active="0"] .gilt{background:linear-gradient(110deg,#fff5a6,#ffdb32);box-shadow:inset 0 -2px #ffc20055}
+.tour{background:#1b133255}
+.scene button{font-family:var(--serif)}
+.world-meta{color:#fff}
+#gallery{display:grid;place-items:center;position:absolute;right:var(--edge);bottom:calc(6% + 90px);width:42px;height:42px;background:#0d091e70;border-radius:50%;border:1px solid #ffffff85;color:#fff}
+#gallery:hover{background:#442889b8;border-color:var(--gold)}
+#gallery svg{width:18px}
+#viewer{position:fixed;inset:0;margin:auto;padding:0;max-height:100%;height:100dvh;max-width:100%;width:100%;border:0;border-radius:0;background:#07060c;overflow:hidden}
+#viewer[open]{display:grid;place-items:center}
+#viewer img{width:100%;height:100dvh;object-fit:contain}
+#viewer button{position:absolute;z-index:1;top:50%;left:2vw;width:50px;height:50px;border:1px solid #ffffff4f;background:#080814a8;border-radius:50%;font:32px/1 Arial;display:grid;place-items:center}
+#viewer button:hover{background:#6032a5;color:var(--gold)}
+#viewer .leave{top:24px;right:2vw;left:auto}
+#viewer #later{left:auto;right:2vw}
+#viewer p{position:absolute;inset:auto 0 0;padding:44px 20px 28px;text-align:center;background:linear-gradient(transparent,#05020b99);color:#fff;letter-spacing:2px}
+body:has(#viewer[open]){overflow:hidden}
+#mobile-nav a[aria-current]{color:var(--gold)}
+#detail-dialog[open]{border-color:#a485e354}
+.day-tabs button,.school-tabs button,.filters button,.thumb{position:relative}
+[data-school][aria-selected=true]{background:linear-gradient(95deg,#8653f027,transparent)}
+.mark[aria-pressed=true]{background:#501cb9;border-color:#e7d5ff99}
+#worlds{position:relative}
+#rail{position:absolute;left:0;top:0;height:100%;width:calc((100% - 70px)/6);outline:2px solid var(--gold);outline-offset:2px;pointer-events:none;border-radius:1px}
+.thumb[aria-pressed=true]:before{display:none}
+@media(max-width:980px){
+ .brand img{width:42px;height:42px}
+ #gallery{bottom:auto;top:90px}
+ #panes img:first-child{object-position:34% 50%}
+ .stage[data-active="0"] #panes:after{background:linear-gradient(90deg,#0d091bca,transparent 72%),linear-gradient(#08041a51,transparent 30%,transparent 51%,var(--bg) 99%)}
+}
+@media(max-width:720px){
+ .brand img{width:39px;height:39px}
+ #rail{width:calc((100% - 40px)/6)}
+ #gallery{top:84px;width:38px;height:38px}
+ #panes img:first-child{object-position:50% top;height:76%;top:3%}
+ .stage[data-active="0"] #panes:after{background:linear-gradient(#0c081e 0%,#0c081e66 16%,transparent 28%,transparent 45%,#0c101545 55%,var(--bg) 78%)}
+ .stage[data-active="2"]:not([data-active="0"]) #panes:after{background:linear-gradient(#130d27ab,transparent 19%,#910fff14 40%,#26065195 65%,var(--bg))}
+ #viewer button{width:42px;height:42px;top:auto;bottom:14%;left:6vw}
+ #viewer #later,#viewer .leave{right:6vw}
+ #viewer .leave{bottom:auto}
+ #viewer p{font-size:12px;letter-spacing:1px}
+ .stage[data-active="0"] .stage-copy{filter:drop-shadow(0 2px 12px #08061f44)}
+}
+@media(max-width:375px){.brand img{width:32px;height:32px}}
+@media(prefers-reduced-motion:no-preference){
+ button,.brand img,.text-link,.desktop-nav a,.actions svg,.thumb,.mark svg,#gallery svg{transition:scale var(--spring-snap-duration) var(--spring-snap),color .2s,border-color .2s,background-color .2s,translate var(--spring-glide-duration) var(--spring-glide),rotate var(--spring-glide-duration) var(--spring-glide)}
+ button:active,.brand:active img,.text-link:active{scale:.965;transition-duration:60ms}
+ .brand:hover img{rotate:-6deg;scale:1.03}
+ .actions .gilt:hover svg{translate:5px}
+ .tour:hover svg,#gallery:hover svg{scale:1.12}
+ .thumb:hover{transform:none;translate:0 -3px}
+ .thumb[aria-pressed=true]{translate:0}
+ #rail{transition:transform var(--spring-glide-duration) var(--spring-glide)}
+ .stage-copy h1>span,.stage-copy h1 em,.actions{animation:write-in var(--spring-flow-duration) var(--spring-flow) backwards}
+ .stage-copy h1 em{animation-delay:60ms}.actions{animation-delay:100ms}
+ @keyframes write-in{from{clip-path:inset(0 100% 0 -10%);opacity:.45;translate:0 9px}to{clip-path:inset(-10% -10%);opacity:1;translate:none}}
+ .desktop-nav a:after{transition:transform var(--spring-snap-duration) var(--spring-snap)}
+ .desktop-nav a:not([aria-current]):after{content:"";position:absolute;bottom:0;left:0;height:2px;width:100%;background:var(--iris);transform:scaleX(0);transform-origin:left}
+ .desktop-nav a:hover:after{transform:scaleX(1)}
+ .school-tabs button,.day-tabs button{transition:color .25s,background-color .25s,border-color .24s,scale .16s}
+ .day-tabs button:after,.school-tabs button:after{content:"";height:2px;position:absolute;bottom:-1px;inset-inline:0;background:linear-gradient(90deg,var(--gold) 60%,var(--iris));transform:scaleX(0);transform-origin:left;transition:transform var(--spring-glide-duration) var(--spring-glide)}
+ button[aria-selected=true]:after{transform:scaleX(1)}
+ #mobile-nav{transform-origin:90% 0;transition:opacity .18s,transform .28s var(--spring-glide),display .28s allow-discrete}
+ #mobile-nav[hidden]{opacity:0;transform:translateY(-10px) scale(.98)}
+ dialog#detail-dialog{transition:opacity .15s,transform .18s var(--ease-exit),display .18s allow-discrete,overlay .18s allow-discrete}
+ dialog#detail-dialog:not([open]){opacity:0;transform:scale(.98) translateY(5px);pointer-events:none}
+ dialog#detail-dialog[open]{opacity:1;transform:none;transition-duration:.21s,.33s,.33s,.33s;transition-timing-function:ease-out,var(--spring-glide),linear,linear}
+ dialog::backdrop{transition:opacity .17s,display .17s allow-discrete,overlay .17s allow-discrete}
+ dialog:not([open])::backdrop{opacity:0;pointer-events:none}
+ @starting-style{
+   #mobile-nav:not([hidden]){opacity:0;transform:translateY(-10px) scale(.98)}
+   dialog#detail-dialog[open]{opacity:0;transform:scale(.96) translateY(9px)}
+   dialog[open]::backdrop{opacity:0}
+ }
+}
+#panes:after{z-index:2;pointer-events:none}

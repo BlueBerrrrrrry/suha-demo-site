@@ -1,0 +1,11 @@
+neon.webp  https://www.rockstargames.com/VI/_next/static/media/Vice_City_22.0--9jlb822n~g.jpg
+gate.webp  https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg?t=1777363040
+well.webp  https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_87a9f2941e114a2bb834db6350ccbedc1ade794d.1920x1080.jpg?t=1788379439
+arena.webp  https://www.riotgames.com/darkroom/1440/575dbae54c177b0e79e5806445114ca7:cbb30fd624a5f29e352139a172522cc2/54110925507-4fb600aba0-k.png
+blade.webp  https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg?t=1793261976
+wukong.webp  https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_524a39da392ee83dde091033562bc719d46b5838.1920x1080.jpg?t=1760601605
+spire.webp  https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376
+wild.webp  https://zelda.nintendo.com/breath-of-the-wild/assets/media/wallpapers/desktop-1.jpg
+coast.webp  https://www.rockstargames.com/VI/_next/static/media/Vice_City_27.0d2e~w_r93hmh.jpg
+finals.webp  https://www.riotgames.com/darkroom/1440/c1b708dbce3020cad64c3a0e328125f9:3cf2df7ec37b5480e5c8e03e80fb5368/54111932840-dd2da4ff32-k.png
+prologue.webp  https://i.playground.ru/e/3sWuGsgkLmHMaXOXEM7AGQ.png

@@ -1,0 +1,71 @@
+.section-marker,.tiny-tag,.eyebrow,.principles strong span,.day-image-label,.art-bottom,.art-code,.school-detail .eyebrow,.school-tabs small,.tags span,.explore-action small,.footer-bottom,.footer-bottom p,.campus-panorama figcaption>span,.principle-note>span:first-child,.school-tabs .tab-number{font-size:12px}
+.text-link,.principles p,.section-heading>p,.day-tabs button,.day-copy p,.school-detail p,.school-detail .text-link,.about-copy,.filters button,.explore-action p,.day-location{font-size:14px}
+.text-link{min-height:40px}.filters button{color:#c0c6cc}.school-tabs .tab-number{color:#aebac3}
+.campus,.schools{background:#14191f}.school-panel{background:var(--bg)}.school-photo img{transition:opacity .24s}
+.school-tabs b{color:#a6acb1}
+.project-grid article{position:relative}
+.project-card{display:block;text-align:left;width:100%;padding:0}
+.project-visual{aspect-ratio:1.8;overflow:hidden;background:var(--surface)}
+.project-visual img{object-fit:cover;height:100%;width:100%;transition:transform .5s}
+.project-card:hover img{transform:scale(1.03)}
+.project-card small{font-size:13px;color:var(--gold);display:block;margin:20px 0 10px}
+.project-card h3{font-size:22px}
+.project-card:hover h3{color:var(--gold)}
+.mark{position:absolute;top:10px;right:10px;background:#0e161fbb;border:1px solid #ffffff55;width:42px;height:42px;justify-content:center;border-radius:50%}
+.mark[aria-pressed=true] svg{fill:var(--gold);color:var(--gold)}
+#more-projects{display:block;margin:44px auto 0;padding-inline:18px;border-bottom:1px solid var(--gold)}
+#more-projects[hidden]{display:none}
+.explore-action small,.explore .eyebrow{color:#323325}
+dialog{width:min(650px,94%);max-width:94vw;max-height:88svh;overscroll-behavior:contain;border-radius:6px;border-color:#897654;padding:0 28px 28px}
+.dialog-top{position:sticky;top:0;background:#141a21;z-index:2;padding:16px 0 12px;margin-bottom:10px;gap:12px}
+.dialog-close{flex:none;border-radius:50%}
+dialog h2{font-size:27px;letter-spacing:0}#dialog-title:focus{outline:none}
+dialog .tour,dialog .gilt{min-height:44px;font-size:14px;padding:0 18px}
+.dialog-actions,.notefoot{gap:10px;flex-wrap:wrap;margin-top:22px}
+.notefoot,.entries button,.entries a{display:flex;align-items:center;justify-content:space-between}
+.notefoot{border-top:1px solid var(--line);font-size:13px;color:#bcc6cf;padding-top:12px}
+.choices,.entries{display:grid;gap:10px;margin:18px 0}
+.choices button,.entries button,.entries a{background:#202831;text-align:left;line-height:1.65;font-size:15px;padding:14px 16px;border:1px solid transparent}
+.choices button:hover,.choices [aria-pressed=true],.entries :is(a,button):hover{border-color:var(--gold)}
+.choices span,.entries span{color:var(--gold);font-size:14px}
+.choices span{margin-right:18px}
+.entries span{flex:none}
+.topic{width:100%;max-height:195px;object-fit:cover;margin:0 0 14px}
+dialog label{font-size:15px;line-height:1.8;color:#f7dec0}
+textarea{display:block;width:100%;background:#0a1016;color:#fff;border:1px solid #53616e;border-radius:4px;font-family:inherit;font-size:16px;line-height:1.6;padding:12px;margin:10px 0;resize:vertical}
+textarea:focus{outline:2px solid var(--gold)}
+#save-state,dialog .dialog-note{font-size:13px;color:#adb8c3}
+#storage-warning{color:#ffd78a;margin-bottom:16px}
+dialog button:disabled{opacity:.55;cursor:default}
+progress{width:100%;accent-color:var(--gold);height:12px;margin:16px 0}
+dialog ol{line-height:1.75}
+@media(min-width:721px) and (max-width:960px){.school-tabs small{display:none}.filters button{font-size:13px;padding:10px}.project-card h3{font-size:18px}}
+@media(max-width:720px){
+.section-marker{gap:8px;flex-wrap:wrap}.section-heading{align-items:flex-start}
+.filters{flex-wrap:wrap;gap:6px}.filters button{font-size:13px;padding:9px 10px}
+.school-tabs small{display:none}.school-tabs button{min-height:54px}.school-tabs button>span:nth-child(2){font-size:14px}
+.school-photo{min-height:220px;height:220px}.school-photo .art-word{font-size:52px}
+.principles p{font-size:13px}.art-bottom{font-size:11px}
+dialog{padding:0 16px 20px}.dialog-top{padding-top:10px}dialog h2{font-size:22px}
+dialog .tour,dialog .gilt{padding:0 12px;font-size:13px}.dialog-actions{gap:8px}
+.choices button,.entries button,.entries a{font-size:14px;padding:12px}.entries span{font-size:12px}
+.campus-panorama figcaption>span{font-size:11px}.day-tabs button{font-size:13px}
+}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+.about-grid,.day-panel{animation:enter-view linear both;animation-timeline:view();animation-range:entry 0% entry 25%}
+@keyframes enter-view{from{transform:translateY(22px);opacity:.94}to{transform:none;opacity:1}}
+}}
+.school-panel,.tags span{border:0}.tags span{background:#e6c3880e}.brand small,.overture,.day-image-label,.school-photo .art-code,.school-photo .art-bottom{font-size:11px}
+
+@media(max-width:720px){.brand small{letter-spacing:.4px;font-size:11px;transform:scaleX(.83);transform-origin:left;max-width:115px;white-space:nowrap}.brand{gap:4px}.overture{letter-spacing:1.6px}}
+@media(max-width:356px){.brand small{display:none}}
+
+@media(max-width:720px){.school-detail h3{font-size:20px;text-wrap:balance}.principle-note p{font-size:16px}.about-grid h2{letter-spacing:-1px}}
+
+@media(hover:hover){.thumb:is(:hover,:focus-visible):after{content:attr(data-label);background:#040a12aa;display:grid;place-items:center;font-size:13px;letter-spacing:1px}}
+@media(max-width:720px){.overture{display:none}.stage-copy p{max-width:88vw}dialog p,dialog ol{font-size:14px}.stage-copy{bottom:calc(11vw + 123px)}}
+@media(max-width:375px){.stage-copy p{font-size:13px;letter-spacing:0}}
+dialog:has(#answer) .dialog-actions{position:sticky;bottom:-28px;background:#141a21;padding:12px 0;box-shadow:0 -10px 14px #141a21c9}
+dialog:has(#answer) textarea{scroll-margin-bottom:100px}
+@media(max-width:720px){dialog:has(#answer) .dialog-actions{bottom:-20px}}
+@media(max-height:540px),(max-width:365px){dialog:has(#answer) .dialog-actions{position:static}}
